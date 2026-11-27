@@ -1,5 +1,5 @@
 {
-  "updated": "17 Nov 2026",
+  "updated": "27 Nov 2026",
   "categories": [
     { "name": "Software & Setup", "items": [
       {"g":"Engines","t":"Unity Hub","u":"https://unity.com/unity-hub"},
@@ -85,6 +85,23 @@
       {"g":"ink","t":"Writing with ink — the full language in one document","a":"2026-10-03","u":"https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md"},
       {"g":"ink","t":"ink-unity-integration — Unity package","a":"2026-10-03","u":"https://github.com/inkle/ink-unity-integration"},
       {"g":"ink","t":"Inky — the ink editor","a":"2026-10-03","u":"https://github.com/inkle/inky"}
+    ]},
+    { "name": "Malifaux", "items": [
+      {"g":"Our tools","t":"Prof. Angrybeard — Malifaux 4E Card Database (web app)","a":"2026-11-27","u":"https://profangrybeard.github.io/Malifaux4eDB/"},
+      {"g":"Start here","t":"Goonhammer — Malifaux hub (intro guide and series index)","a":"2026-11-27","u":"https://goonhammer.com/malifaux"},
+      {"g":"Start here","t":"Goonhammer — Fourth Edition lore and faction changes (post-Burning Man status quo)","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-fourth-edition-lore-and-faction-changes"},
+      {"g":"Start here","t":"TV Tropes — Malifaux setting overview","a":"2026-11-27","u":"https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/Malifaux"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Guild — law, mines and the Enclave","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-the-guild"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Arcanists — the Union and illegal magic","a":"2026-11-27","u":"https://goonhammer.com/malifaux-faction-focus-the-arcanists"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Neverborn — the native world fights back","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-the-neverborn"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Resurrectionists — necromancy and the Quarantine Zone","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-the-resurrectionists"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Outcasts — mercenaries, bandits and Tyrants","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-the-outcasts"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Bayou — gremlins and the eastern swamps","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-the-bayou"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Ten Thunders — the Earthside crime syndicate","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-the-ten-thunders"},
+      {"g":"Factions (Goonhammer Faction Focus)","t":"The Explorer's Society — ruins, relics and expeditions","a":"2026-11-27","u":"https://www.goonhammer.com/malifaux-faction-focus-explorers-society"},
+      {"g":"Official fiction","t":"Wyrd Games — Breachside Broadcast (narrated story podcast, 280+ episodes)","a":"2026-11-27","u":"https://podcasts.apple.com/us/podcast/breachside-broadcast/id982007163"},
+      {"g":"Character reference","t":"TV Tropes — Malifaux characters: Earth (nations, the Guild of Mercantilers)","a":"2026-11-27","u":"https://tvtropes.org/pmwiki/pmwiki.php/Characters/MalifauxEarth"},
+      {"g":"Character reference","t":"TV Tropes — Malifaux characters: the native world (Tyrants, monsters, the Burning Man's arrivals)","a":"2026-11-27","u":"https://tvtropes.org/pmwiki/pmwiki.php/Characters/MalifauxMalifaux"}
     ]},
     { "name": "Visual Reference", "items": [
       {"g":"Color palettes","t":"Colormind — palette generator","u":"http://colormind.io/"},
