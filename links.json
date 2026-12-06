@@ -1,5 +1,5 @@
 {
-  "updated": "27 Nov 2026",
+  "updated": "6 Dec 2026",
   "categories": [
     { "name": "Software & Setup", "items": [
       {"g":"Engines","t":"Unity Hub","u":"https://unity.com/unity-hub"},
@@ -140,6 +140,9 @@
       {"g":"Narrative & structure","t":"Emily Short — Writing IF: tools, process, craft & publishing","a":"2026-10-03","u":"https://emshort.blog/how-to-play/writing-if/"},
       {"g":"Metagame & theory","t":"Eric Zimmerman — Secret history of The Metagame","u":"https://ericzimmerman.wordpress.com/2011/02/18/secret-history-of-the-metagame/"},
       {"g":"Metagame & theory","t":"The Metagame — the card game","u":"http://metaga.me/"}
+    ]},
+    { "name": "Careers & Industry", "items": [
+      {"g":"AI & hiring","t":"The Rookies — AI and creative careers: what studios want from students now (games, VFX, animation)","a":"2026-12-06","u":"https://www.therookies.co/blog/careers/ai-creative-careers"}
     ]}
   ]
 }
