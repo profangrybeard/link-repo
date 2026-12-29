@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="canonical" href="https://timlindsey.com/links/">
+<script>
+/* This page lives at timlindsey.com/links. The old GitHub address forwards there, keeping the page, search and #section. */
+if (/\.github\.io$/.test(location.hostname))
+  location.replace('https://timlindsey.com/links' + location.pathname.replace(/^\/link-repo/, '') + location.search + location.hash);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
@@ -288,8 +294,8 @@
 <div id="qr" role="dialog" aria-modal="true" aria-label="QR code for this page">
   <button id="qrClose" type="button" aria-label="Close QR code">&times;</button>
   <p class="qt">Prof. Angrybeard's<br>Link Repo</p>
-  <img src="qr-plain.png" alt="QR code linking to profangrybeard.github.io/link-repo" width="900" height="900">
-  <div class="qu">profangrybeard.github.io/link-repo</div>
+  <img src="qr-plain.png" alt="QR code linking to timlindsey.com/links" width="900" height="900">
+  <div class="qu">timlindsey.com/links</div>
   <div class="qh">Tap anywhere to close</div>
 </div>
 
