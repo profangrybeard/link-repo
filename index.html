@@ -13,6 +13,15 @@ if (/\.github\.io$/.test(location.hostname))
 <meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F4F2EE" media="(prefers-color-scheme: light)">
 <title>Link Repo</title>
+<meta name="description" content="Software, engine docs, tutorials and references for class, all searchable.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://timlindsey.com/links/">
+<meta property="og:title" content="Link Repo, Tim Lindsey">
+<meta property="og:description" content="Software, engine docs, tutorials and references for class, all searchable.">
+<meta property="og:image" content="https://timlindsey.com/links/share-links.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -68,6 +77,8 @@ if (/\.github\.io$/.test(location.hostname))
 
   /* ---- masthead ---- */
   header{padding:clamp(32px,9vw,64px) 0 20px;}
+  .home{display:inline-block;padding:8px 0;margin-bottom:8px;color:var(--text);font-weight:600;text-decoration:none;}
+  .home:hover{text-decoration:underline;text-underline-offset:.2em;}
   h1{
     font-family:"Bricolage Grotesque",system-ui,sans-serif;
     font-optical-sizing:auto;
@@ -255,6 +266,7 @@ if (/\.github\.io$/.test(location.hostname))
 <div class="wrap">
 
   <header>
+    <a class="home" href="https://timlindsey.com/">Tim Lindsey</a>
     <h1>Link&nbsp;Repo</h1>
     <div class="meta"><b id="total">—</b> links · <b id="cats">—</b> categories · updated <b id="stamp">—</b></div>
   </header>
@@ -514,11 +526,12 @@ const qrBtn = document.getElementById('qrBtn');
 const qrClose = document.getElementById('qrClose');
 
 function showQR(on){
+  const wasOpen = qr.classList.contains('show');
   qr.classList.toggle('show', on);
   qrBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
   document.body.style.overflow = on ? 'hidden' : '';
   if(on){ qrClose.focus(); }
-  else { qrBtn.focus(); }
+  else if(wasOpen){ qrBtn.focus(); }
   const want = on ? '#qr' : location.pathname + location.search;
   if(on && location.hash !== '#qr') history.pushState(null, '', want);
   if(!on && location.hash === '#qr') history.replaceState(null, '', want);
